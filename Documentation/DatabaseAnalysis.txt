@@ -1,0 +1,42 @@
+DATABASE SCHEMA INVENTORY
+Generated from the configured SQL Server catalog on 2026-12-13.
+
+This inventory reports schema metadata only. It intentionally omits server names,
+record counts, student or customer details, backup locations, and database contents.
+
+Database: SchoolManagementSystem
+Application schema: [school]
+Historical schema: [legacy]
+
+USER OBJECT COUNTS
+  Tables: 41
+  Views: 3
+  Table triggers: 11
+  Primary keys: 41
+  Foreign keys: 51
+  Check constraints: 15
+  Default constraints: 21
+  Unique constraints: 10
+  Additional unique indexes: 19
+  User-defined stored procedures: 0
+  User-defined functions: 0
+
+TABLES
+  [legacy]: allocation, course, enrollment, student, teacher
+  [school]: ACADEMIC_GROUP, ACADEMIC_GROUP_SUBJECT, ACADEMIC_YEAR, ADMISSION,
+    APS_MIGRATION_LOG, ATTENDANCE, CLASS, CLASS_LEGACY_ARCHIVE, CLASS_SUBJECT,
+    DEPARTMENT, ENROLLMENT, EXAMINATION, EXAMINATION_LEGACY_ARCHIVE,
+    EXAMINATION_SUBJECT, FEE, FEE_CATEGORY, GRADE_SCALE, GUARDIAN, PAYMENT,
+    PREVIOUS_ACADEMIC_RECORD, RESULT, SCHOOL_CALENDAR, SCHOOL_NOTICE, SECTION,
+    STAFF, STAFF_ATTENDANCE, STUDENT, STUDENT_DOCUMENT, STUDENT_GUARDIAN,
+    STUDENT_TRANSFER, SUBJECT_LEGACY_ARCHIVE, SUBJECTS, TEACHER,
+    TEACHER_ATTENDANCE, TERM, TIMETABLE_SLOT
+
+VIEWS
+  [school].[VW_STUDENT_RESULT_REPORT]
+  [school].[VW_CURRENT_STUDENT_ROSTER]
+  [school].[VW_CURRENT_CLASS_GROUP_COUNTS]
+
+The complete schema export, including columns, types, nullability, defaults,
+keys, indexes, relationships, views, and triggers, is in
+Database/01_Database_Schema.sql. No live table data was exported.

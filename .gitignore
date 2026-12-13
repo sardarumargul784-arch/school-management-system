@@ -1,0 +1,43 @@
+# Python bytecode and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+*.iml
+.idea/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# SQL Server data and backup files
+*.bak
+*.trn
+*.mdf
+*.ndf
+*.ldf
+
+# Local exports, logs, caches, and generated archive
+*.csv
+*.log
+Complete_Project_Backup.zip
+RCP-*.txt
+FeeReceipt*.txt
+*.receipt.txt
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Operating-system metadata
+Thumbs.db
+.DS_Store

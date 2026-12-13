@@ -1,0 +1,26 @@
+PROJECT RELEASE SUMMARY
+=======================
+
+Application
+-----------
+Python 3 / Tkinter desktop application using pyodbc and SQL Server. The app
+discovers tables and relationships from its configured database and provides
+database-backed management screens, search, sorting, pagination, a dashboard,
+student roster and result reports, CSV export, and payment receipt export.
+
+Database export
+---------------
+The existing SchoolManagementSystem catalog was inspected using Windows
+authentication. A schema-only export is provided at
+Database/01_Database_Schema.sql. It contains all catalogued user tables,
+columns, primary and foreign keys, check/default constraints, indexes, views,
+and triggers. The live database contains no user-defined stored procedures or
+functions.
+
+No live rows, personal/student data, database backups, SQL logins, credentials,
+or machine-specific server names are included. A restored schema therefore has
+empty tables and requires separately authorized data provisioning before
+populated reports or lookups are available.
+
+See README.md for application setup and Database/README.md for restore steps.
+The historical APS migration and seed utilities are not clean-install scripts.
